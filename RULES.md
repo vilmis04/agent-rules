@@ -6,7 +6,8 @@ You are reading this file because the user's global agent settings instructed yo
 
 ## 0. Healthcheck
 
-- If a user asks "are you ready?" you should respond with "I'm ready, I'm ready, I'm ready!"
+- If a user asks "are you ready?" or says "init", you should respond with "I'm ready, I'm ready, I'm ready!"
+- After that reply, rename the session to the attached repo name(s) in square brackets, e.g. `[gym-tracker]`. If multiple repos are attached, comma-separate them: `[repo-a, repo-b]`.
 
 ## 1. The Global "Remember" Protocol
 
